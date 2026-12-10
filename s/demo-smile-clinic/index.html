@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pearl Lane Dental Clinic · South Delhi (demo)</title>
+<meta name="description" content="Demo dental clinic website by Footfall Boost: tap where it hurts, see what we would check, and book on WhatsApp.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Footfall Boost">
+<meta property="og:title" content="Pearl Lane Dental Clinic · South Delhi (demo)">
+<meta property="og:description" content="Demo dental clinic website by Footfall Boost: tap where it hurts, see what we would check, and book on WhatsApp.">
+<meta property="og:image" content="https://footfallboost.com/s/demo-smile-clinic/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://footfallboost.com/s/demo-smile-clinic/og.jpg">
+<meta name="theme-color" content="#0E3B3A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4c4d28f9-8821-4f59-9bef-363aca82416a"></script>
+<style>
+:root{--bg:#F6F8F5;--ink:#10302F;--mute:#4B6665;--p:#0E7C73;--pd:#0A5A54;--mint:#D6EDE6;--sand:#EFE9DC;--card:#fff;--line:#d3e2dc;--dark:#0E3B3A;--gum:#F2B8B0;--r:18px;--sh:0 12px 30px rgba(14,59,58,.09);--hf:"Fraunces",Georgia,serif;--bf:"Figtree",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--bf);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:clip;padding-bottom:70px}
+h1,h2,h3{font-family:var(--hf);line-height:1.12;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}img,svg{display:block;max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.sample{background:var(--dark);color:#e6f3ef;font-size:13px;padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center}
+.sample a{background:#25D366;color:#06351b;font-weight:700;text-decoration:none;padding:6px 14px;border-radius:99px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--p);color:#fff;font:700 16px var(--bf);text-decoration:none;padding:13px 22px;border-radius:99px;border:0;cursor:pointer;min-height:48px}
+.btn.alt{background:transparent;color:var(--pd);box-shadow:inset 0 0 0 2px var(--pd)}
+.btn.full{width:100%}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0}
+.logo{font:700 21px var(--hf);color:var(--pd);text-decoration:none;display:flex;align-items:center;gap:9px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--p);display:grid;place-items:center}
+.links{display:none}
+.navbtn{min-height:42px;padding:9px 18px}
+.hero{padding:6px 0 38px}
+.hero h1{font-size:clamp(34px,9.5vw,60px);color:var(--dark);max-width:13em}
+.hero .sub{font-size:17px;color:var(--mute);margin:14px 0 20px;max-width:34em}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.pain{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:20px 16px;box-shadow:var(--sh)}
+.pain h2{font-size:22px;color:var(--dark)}
+.pain .hint{font-size:14px;color:var(--mute);margin:4px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chips button{font:600 15px var(--bf);padding:10px 15px;border-radius:99px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:44px}
+.chips button[aria-pressed=true]{background:var(--p);border-color:var(--p);color:#fff}
+.map{background:var(--mint);border-radius:20px;padding:6px;margin-bottom:14px}
+.map svg{width:100%;height:auto}
+.tooth{fill:#fff;stroke:#8ab9b0;stroke-width:2.5;transition:fill .2s,stroke .2s,opacity .2s;cursor:pointer}
+.gum{fill:none;stroke:#f6d3cd;stroke-width:44;stroke-linecap:round;transition:stroke .2s;cursor:pointer}
+.map.has .tooth{opacity:.35}
+.map.has .tooth.on{opacity:1;fill:var(--p);stroke:var(--pd)}
+.map.has .gum{stroke:#f6d3cd;opacity:.55}
+.map.has .gum.on{stroke:var(--gum);opacity:1}
+.out{border-radius:16px;background:var(--sand);padding:16px 16px 18px}
+.out h3{font-size:20px;color:var(--dark);margin-bottom:4px}
+.out p{color:var(--ink);font-size:15.5px}
+.out .btn{margin-top:12px}
+section{padding:44px 0}
+section.tint{background:var(--mint)}
+h2.t{font-size:clamp(27px,6.6vw,42px);color:var(--dark);margin-bottom:8px}
+.lead{font-size:17px;color:var(--mute);max-width:38em;margin-bottom:22px}
+.urgent{background:var(--dark);color:#e6f3ef;padding:18px 0}
+.urgent .wrap{display:flex;flex-direction:column;gap:12px}
+.urgent b{font:700 20px var(--hf);color:#fff}
+.urgent .btn{background:#25D366;color:#06351b;align-self:flex-start}
+.grid{display:grid;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--sh)}
+.card h3{font-size:19px;color:var(--pd);margin-bottom:5px}
+.card p{font-size:15px;color:var(--mute)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{font:700 15px var(--bf);padding:9px 16px;border-radius:99px;border:2px solid var(--pd);background:transparent;color:var(--pd);cursor:pointer;min-height:42px}
+.tabs button[aria-selected=true]{background:var(--pd);color:#fff}
+.card[hidden]{display:none}
+.recall{display:grid;gap:12px;background:var(--card);border-radius:22px;padding:20px;border:1px solid var(--line);margin-top:20px}
+.recall label{font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:6px}
+input,select,textarea{font:inherit;font-weight:400;padding:12px 13px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
+#rcout{font-weight:700;color:var(--pd);min-height:1.5em}
+.timeline{list-style:none;display:grid;gap:0;counter-reset:s;border-left:3px solid var(--p);margin-left:14px}
+.timeline li{counter-increment:s;position:relative;padding:0 0 22px 26px}
+.timeline li::before{content:counter(s);position:absolute;left:-17px;top:-2px;width:31px;height:31px;border-radius:50%;background:var(--p);color:#fff;font:700 15px var(--bf);display:grid;place-items:center}
+.timeline h3{font-size:19px;color:var(--dark)}
+.timeline .min{display:inline-block;font-size:13px;font-weight:700;color:var(--pd);background:var(--mint);padding:1px 10px;border-radius:99px;margin:4px 0}
+.timeline p{color:var(--mute);font-size:15px}
+.team .mono{width:58px;height:58px;border-radius:50%;background:var(--mint);color:var(--pd);display:grid;place-items:center;font:700 22px var(--hf);margin-bottom:10px}
+.rev blockquote{background:var(--card);border-radius:var(--r);padding:20px;border-left:6px solid var(--p);box-shadow:var(--sh);font-size:16px}
+.rev cite{display:block;margin-top:9px;font-style:normal;font-weight:700;font-size:14px;color:var(--pd)}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.builder{display:grid;gap:16px}
+.form{background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);border-radius:24px;padding:18px;display:grid;gap:14px}
+.form label,.form .lbl{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:15px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative;flex-direction:row}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:inline-block;padding:10px 16px;border:2px solid var(--pd);border-radius:99px;font-weight:700;cursor:pointer;background:var(--card);min-height:44px}
+.seg input:checked+span{background:var(--p);border-color:var(--p);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+.sum{background:var(--sand);border-radius:24px;padding:20px}
+.sum h3{font-size:20px;margin-bottom:10px;color:var(--dark)}
+.sum dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}
+.sum dt{font-weight:700}.sum dd{overflow-wrap:anywhere}
+.sum p{font-size:14px;margin-top:12px;color:var(--mute)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 17px;margin-bottom:10px}
+summary{font:700 18px var(--hf);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--p)}
+details[open] summary::after{content:"–"}
+details p{margin-top:9px;color:var(--mute)}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line)}
+.hours li.today{font-weight:700;color:var(--p)}
+.end{background:var(--dark);color:#fff;border-radius:28px;padding:40px 20px;text-align:center}
+.end h2{font:700 clamp(27px,6.6vw,40px) var(--hf);color:#fff}
+.end p{color:#cfe7e0;margin:10px auto 20px;max-width:30em}
+.end .row{justify-content:center}.end .btn{background:#fff;color:var(--dark)}
+footer{padding:24px 0 40px;text-align:center;font-size:14px;color:var(--mute)}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--card);border-top:1px solid var(--line);display:flex;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+.dock a{flex:1;text-align:center;padding:12px 8px;font-weight:700;font-size:15px;text-decoration:none;border-radius:99px;background:var(--mint);color:var(--ink)}
+.dock a.main{background:var(--p);color:#fff;flex:1.4}
+@media(min-width:760px){
+body{padding-bottom:0}.dock{display:none}
+.wrap{padding:0 28px}
+.links{display:flex;gap:24px;align-items:center;font-weight:600}.links a{text-decoration:none}.navbtn.m{display:none}
+.hero{padding-bottom:60px}
+.hero .grid2{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
+.pain{margin-top:0}
+section{padding:72px 0}
+.urgent .wrap{flex-direction:row;align-items:center;justify-content:space-between}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}.g4{grid-template-columns:repeat(4,1fr)}
+.builder{grid-template-columns:1.2fr .8fr;align-items:start}.form{grid-template-columns:1fr 1fr;padding:26px}.form .full{grid-column:1/-1}
+.sum{position:sticky;top:20px}
+.recall{grid-template-columns:1fr 1fr;align-items:end}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body data-demo="1" data-wa="919335694034" data-slug="demo-smile-clinic" data-name="Pearl Lane Dental Clinic">
+<div class="sample">Demo website by Footfall Boost. Pearl Lane Dental Clinic is a made-up business.
+<a href="https://wa.me/919335694034?text=Hi%20Abhay%2C%20I%20saw%20your%20dental%20clinic%20demo%20website%20%28Pearl%20Lane%29%20and%20I%27d%20like%20one%20for%20my%20clinic." data-umami-event="Sample make-live" data-umami-event-location="demo-smile-clinic">Get one like this</a></div>
+
+<header class="hero">
+<div class="wrap">
+<nav><a class="logo" href="#top"><i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M7.5 3C5 3 3.5 5 3.5 7.5c0 2.2 1 3.6 1.400 5.500.4 2 .5 5 1.600 7.500.4.900 1.400.8 1.700-.3.400-1.500.700-3.500 1.600-3.900.5-.2 1.100-.3 1.700-.3s1.200.1 1.700.3c.9.4 1.200 2.400 1.600 3.900.3 1.100 1.300 1.200 1.700.3 1.100-2.500 1.200-5.500 1.600-7.500.4-1.900 1.400-3.300 1.400-5.500C20.500 5 19 3 16.500 3c-1.700 0-2.800.9-4.500.9S9.200 3 7.500 3z"/></svg></i>Pearl Lane</a>
+<div class="links"><a href="#treatments">Treatments</a><a href="#first">First visit</a><a href="#team">Doctors</a><a href="#faq">FAQ</a><a class="btn navbtn" href="#book">Book a visit</a></div>
+<a class="btn navbtn m" href="#book">Book</a></nav>
+<div class="grid2" id="top">
+<div>
+<h1>Dental care you won't dread walking into.</h1>
+<p class="sub">Check-ups, fillings, root canals and smile work in South Delhi. We explain every step before we start, and you can pause us any time.</p>
+<div class="row"><a class="btn" href="#book" data-umami-event="Sample hero book">Book a visit</a><a class="btn alt" href="#urgent">Toothache today?</a></div>
+</div>
+<div class="pain" id="pain">
+<h2>Where does it bother you?</h2>
+<p class="hint">Tap a concern or a part of the mouth.</p>
+<div class="chips" id="chips"></div>
+<div class="map" id="map"><svg viewBox="0 0 360 250" role="img" aria-label="Diagram of a row of teeth. Tap a concern above to highlight the area."><path class="gum" id="gumP" data-k="gums"/><g id="teeth"></g></svg></div>
+<div class="out" id="out" aria-live="polite"><h3>Not sure what it is?</h3><p>Pick the closest match. We will tell you what we usually check first. This is a guide, not a diagnosis.</p></div>
+</div>
+</div>
+</div>
+</header>
+
+<div class="urgent" id="urgent"><div class="wrap"><div><b>Toothache right now?</b><br>Message us. We keep same-day slots for pain and swelling.</div><a class="btn" href="https://wa.me/919335694034?text=Hi%20Abhay%2C%20I%20tried%20the%20toothache%20button%20on%20the%20Pearl%20Lane%20demo." target="_blank" rel="noopener" data-umami-event="Sample urgent chat">Message on WhatsApp</a></div></div>
+
+<section id="treatments"><div class="wrap"><h2 class="t">What we do</h2><p class="lead">Everything under one roof, so you do not get sent around.</p>
+<div class="tabs" role="tablist" id="tabs"><button aria-selected="true" data-f="all">All</button><button aria-selected="false" data-f="care">Check-ups</button><button aria-selected="false" data-f="fix">Repair</button><button aria-selected="false" data-f="smile">Smile</button><button aria-selected="false" data-f="kids">Kids</button></div>
+<div class="grid g3" id="tg">
+<div class="card" data-c="care"><h3>Check-up and cleaning</h3><p>Exam, scaling and polish. The visit that prevents the rest.</p></div>
+<div class="card" data-c="care"><h3>Digital X-rays</h3><p>Low-dose images that show what the eye cannot.</p></div>
+<div class="card" data-c="fix"><h3>Fillings</h3><p>Tooth-coloured fillings that blend in.</p></div>
+<div class="card" data-c="fix"><h3>Root canal treatment</h3><p>Saves the tooth and ends the pain, usually in one or two visits.</p></div>
+<div class="card" data-c="fix"><h3>Crowns and bridges</h3><p>Strong, natural-looking cover for weak or missing teeth.</p></div>
+<div class="card" data-c="fix"><h3>Implants and dentures</h3><p>Options for missing teeth, explained honestly.</p></div>
+<div class="card" data-c="smile"><h3>Teeth whitening</h3><p>Safe brightening, matched to your enamel.</p></div>
+<div class="card" data-c="smile"><h3>Braces and clear aligners</h3><p>Straighter teeth for teens and adults.</p></div>
+<div class="card" data-c="smile"><h3>Smile makeover</h3><p>Bonding and veneers planned around your face.</p></div>
+<div class="card" data-c="kids"><h3>Children's dentistry</h3><p>Gentle first visits, sealants and fluoride.</p></div>
+</div>
+<div class="recall"><label>When was your last check-up?<input type="date" id="rcd"></label><div><p id="rcout" aria-live="polite">Pick a date to see when your next check-up is due.</p><a class="btn alt" id="rcb" href="#book" style="margin-top:8px">Book it now</a></div></div>
+</div></section>
+
+<section class="tint" id="first"><div class="wrap split"><div><h2 class="t">Your first visit, minute by minute</h2><p class="lead">No surprises. This is what the first 40 minutes look like.</p></div>
+<ol class="timeline"><li><h3>We listen</h3><span class="min">5 min</span><p>Tell us what worries you, in your own words. No forms to fill first.</p></li><li><h3>Exam and X-ray</h3><span class="min">10 min</span><p>A gentle look at teeth and gums, with a small X-ray only if needed.</p></li><li><h3>We explain the plan</h3><span class="min">10 min</span><p>What needs doing now, what can wait, and the choices for each. You decide.</p></li><li><h3>Cleaning, if you want it</h3><span class="min">15 min</span><p>Done the same day when time allows, so you leave feeling fresh.</p></li></ol></div></section>
+
+<section><div class="wrap"><h2 class="t">Nervous? You're not the only one.</h2><p class="lead">Many of our patients put off a visit for years. Here is how we make it easier.</p>
+<div class="grid g4"><div class="card"><h3>Explain first</h3><p>We show and tell before every step.</p></div><div class="card"><h3>Raise a hand</h3><p>One signal and we stop. Always.</p></div><div class="card"><h3>Numb before needle</h3><p>A numbing gel first, so you barely feel it.</p></div><div class="card"><h3>Sterile every time</h3><p>Sealed, sterilised instruments for every patient.</p></div></div></div></section>
+
+<section class="tint" id="team"><div class="wrap"><h2 class="t">Meet the doctors</h2><p class="lead">Made-up team for this demo. Yours would show your real doctors and photos.</p>
+<div class="grid g3 team"><div class="card"><div class="mono" aria-hidden="true">AR</div><h3>Dr. Ananya Rao</h3><p>General and cosmetic dentistry. Calm, thorough, great with nervous patients.</p></div><div class="card"><div class="mono" aria-hidden="true">KM</div><h3>Dr. Kabir Malhotra</h3><p>Root canals and implants. Explains every option before he starts.</p></div><div class="card"><div class="mono" aria-hidden="true">MI</div><h3>Dr. Meera Iyer</h3><p>Children's dentistry and braces. Turns the first visit into a game.</p></div></div></div></section>
+
+<section><div class="wrap"><h2 class="t">What patients say</h2>
+<div class="grid g3 rev"><blockquote>I had avoided the dentist for years. They explained everything and I did not feel a thing.<cite>Sample review · Riya S.</cite></blockquote><blockquote>My son was scared, now he asks when the next visit is. Truly patient with kids.<cite>Sample review · Nitin K.</cite></blockquote><blockquote>Same-day appointment for a sudden toothache. Pain gone and the plan was clear.<cite>Sample review · Farhan A.</cite></blockquote></div>
+<p class="note">Sample reviews written for this demo. Pearl Lane is a made-up clinic.</p></div></section>
+
+<section class="tint" id="book"><div class="wrap"><h2 class="t">Book a visit</h2><p class="lead">Choose a day and time. It opens WhatsApp, ready to send.</p>
+<div class="builder"><form class="form" id="bf" autocomplete="off">
+<label class="full">What is it about?<select name="concern" id="cn"><option>Routine check-up</option><option>Toothache or pain</option><option>Sensitivity or a cavity</option><option>Bleeding or swollen gums</option><option>Smile and looks</option><option>Child's check-up</option><option>Something else</option></select></label>
+<div class="lbl">Have you visited us before?<div class="seg"><label><input type="radio" name="vis" value="First visit" checked><span>First visit</span></label><label><input type="radio" name="vis" value="Returning"><span>Returning</span></label></div></div>
+<label>Preferred day<input type="date" name="date" id="bd"></label>
+<div class="lbl full">Preferred time<div class="seg"><label><input type="radio" name="time" value="Morning" checked><span>Morning</span></label><label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label><label><input type="radio" name="time" value="Evening"><span>Evening</span></label></div></div>
+<label>Your name<input name="name" placeholder="Your name"></label>
+<label>Who is the patient?<input name="pat" placeholder="Self, child, parent"></label>
+<label class="full">Anything we should know<textarea name="note" id="bn" rows="3" placeholder="Allergies, fear of needles, how long it has hurt"></textarea></label>
+<button class="btn full" type="submit" data-umami-event="Sample book send">Book on WhatsApp</button>
+</form>
+<aside class="sum"><h3>Your request</h3><dl id="sum"></dl><p>We confirm the exact time on chat. Nothing is booked until we reply.</p></aside></div></div></section>
+
+<section id="faq"><div class="wrap"><h2 class="t">Questions people ask</h2>
+<details><summary>Will it hurt?</summary><p>We numb the area first and go slowly. If anything feels uncomfortable, raise your hand and we stop.</p></details>
+<details><summary>Do I need an appointment for a toothache?</summary><p>Message us first. We hold same-day slots for pain and swelling, so you are seen quickly.</p></details>
+<details><summary>How often should I get a check-up?</summary><p>Every six months for most people. Use the reminder above to see your date.</p></details>
+<details><summary>Do you treat children?</summary><p>Yes. Dr. Iyer sees children and teens, and parents can stay in the room.</p></details>
+<details><summary>Is there parking nearby?</summary><p>This is a demo, so there is no real address. A live site would show your parking and landmarks.</p></details></div></section>
+
+<section class="tint" id="visit"><div class="wrap"><h2 class="t">Visit us</h2><p class="lead">Greater Kailash, New Delhi (demo address).</p>
+<div class="grid g2"><div class="card"><h3>Hours</h3><ul class="hours" id="hours"><li><span>Mon</span><span>10am – 8pm</span></li><li><span>Tue</span><span>10am – 8pm</span></li><li><span>Wed</span><span>10am – 8pm</span></li><li><span>Thu</span><span>10am – 8pm</span></li><li><span>Fri</span><span>10am – 8pm</span></li><li><span>Sat</span><span>10am – 6pm</span></li><li><span>Sun</span><span>Emergencies only</span></li></ul></div>
+<div class="card"><h3>Reach us</h3><p>Message us on WhatsApp for appointments, reports and quick questions.</p><div class="row" style="margin-top:14px"><a class="btn" href="https://wa.me/919335694034" target="_blank" rel="noopener" data-umami-event="Sample contact click" data-umami-event-location="demo-smile-clinic">Message on WhatsApp</a></div></div></div></div></section>
+
+<section><div class="wrap"><div class="end"><h2>A healthier smile starts with one visit.</h2><p>Tell us what is bothering you. We will find a time that suits you.</p><div class="row"><a class="btn" href="#book">Book a visit</a></div></div></div></section>
+
+<footer><div class="wrap">Demo website · Pearl Lane Dental Clinic is fictional · Made by <a href="https://footfallboost.com">Footfall Boost</a></div></footer>
+
+<nav class="dock" aria-label="Quick actions"><a class="main" href="#book" data-umami-event="Sample dock book">Book a visit</a><a href="#urgent" data-umami-event="Sample dock urgent">Toothache?</a></nav>
+
+<script>
+(function(){
+var B=document.body,WA=B.dataset.wa;
+var ns='http://www.w3.org/2000/svg';
+/* concerns: zone decides which teeth light up */
+var C=[
+ {k:'ache',label:'Toothache',z:'back',t:'Pain when chewing, or a throbbing tooth',d:'We keep same-day slots for pain. We find the cause first, then explain every option before we begin.',sel:'Toothache or pain'},
+ {k:'sens',label:'Sensitivity',z:'side',t:'Sensitivity or a small cavity',d:'A quick check and a small X-ray tell us whether it needs a filling or just a change at home.',sel:'Sensitivity or a cavity'},
+ {k:'gums',label:'Gums',z:'gums',t:'Bleeding or swollen gums',d:'A gentle deep clean and a simple plan to keep your gums healthy.',sel:'Bleeding or swollen gums'},
+ {k:'smile',label:'Smile',z:'front',t:'Stained, chipped or uneven front teeth',d:'We look at whitening, bonding and aligners and show you what is realistic for your teeth.',sel:'Smile and looks'},
+ {k:'check',label:'Just a check-up',z:'all',t:'A routine check-up',d:'Exam, cleaning and a clear picture of your oral health. Most people need one every six months.',sel:'Routine check-up'}
+];
+var chips=document.getElementById('chips'),out=document.getElementById('out'),map=document.getElementById('map'),gum=document.getElementById('gumP'),tg=document.getElementById('teeth');
+/* build the arch: 16 teeth along a U-shaped ellipse */
+var cx=180,cy=62,rx=124,ry=170,N=16,pts=[];
+function pos(u,k){var a=(200+140*u)*Math.PI/180;return[cx+(rx+(k||0))*Math.cos(a),cy-(ry+(k||0))*Math.sin(a)*0.9]}
+var d='';for(var s=0;s<=40;s++){var p=pos(s/40,0);d+=(s?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)}
+gum.setAttribute('d',d);
+function zone(i){var j=Math.min(i,N-1-i);return j<=2?'back':j<=4?'side':'front'}
+var size={back:[33,29],side:[26,27],front:[22,30]};
+for(var i=0;i<N;i++){
+ var u=i/(N-1),a=(200+140*u)*Math.PI/180,p=pos(u,0);
+ var nx=Math.cos(a)/rx,ny=-Math.sin(a)/(0.9*ry);
+ var ang=Math.atan2(ny,nx)*180/Math.PI-90;
+ var z=zone(i),w=size[z][0],h=size[z][1];
+ var r=document.createElementNS(ns,'rect');
+ r.setAttribute('class','tooth');r.setAttribute('data-z',z);
+ r.setAttribute('x',(-w/2).toFixed(1));r.setAttribute('y',(-h/2).toFixed(1));r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('rx',9);
+ r.setAttribute('transform','translate('+p[0].toFixed(1)+' '+p[1].toFixed(1)+') rotate('+ang.toFixed(1)+')');
+ tg.appendChild(r);
+}
+function show(c){
+ chips.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===c.k)});
+ map.classList.add('has');
+ tg.querySelectorAll('.tooth').forEach(function(t){t.classList.toggle('on',c.z==='all'||t.dataset.z===c.z)});
+ gum.classList.toggle('on',c.z==='gums'||c.z==='all');
+ out.innerHTML='';
+ var h=document.createElement('h3');h.textContent=c.t;
+ var p=document.createElement('p');p.textContent=c.d;
+ var a=document.createElement('a');a.className='btn';a.href='#book';a.textContent='Book a visit for this';
+ a.onclick=function(){var s=document.getElementById('cn');if(s)s.value=c.sel;draw()};
+ out.append(h,p,a);
+}
+C.forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent=c.label;b.dataset.k=c.k;b.setAttribute('aria-pressed','false');b.onclick=function(){show(c)};chips.appendChild(b)});
+function pick(zn){var c=C.filter(function(x){return x.z===zn})[0];if(c)show(c)}
+tg.addEventListener('click',function(e){var z=e.target.dataset&&e.target.dataset.z;if(z)pick(z==='back'?'back':z)});
+gum.addEventListener('click',function(){pick('gums')});
+/* treatments filter */
+var tabs=document.querySelectorAll('#tabs button');
+tabs.forEach(function(b){b.onclick=function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===b)});document.querySelectorAll('#tg .card').forEach(function(c){c.hidden=b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f})}});
+/* recall: next check-up date */
+var rcd=document.getElementById('rcd'),rco=document.getElementById('rcout');
+rcd.max=new Date().toISOString().slice(0,10);
+rcd.onchange=function(){if(!rcd.value){return}var d=new Date(rcd.value);d.setMonth(d.getMonth()+6);var now=new Date(new Date().toDateString());var m=d.toLocaleDateString('en-IN',{month:'long',year:'numeric'});
+ rco.textContent=d<now?'Your check-up was due in '+m+'. A good time to book.':'Your next check-up is due around '+m+'.'};
+/* booking form */
+var f=document.getElementById('bf'),sum=document.getElementById('sum'),bd=document.getElementById('bd');
+bd.min=new Date().toISOString().slice(0,10);
+function rows(){var d=new FormData(f);return[['Reason',d.get('concern')],['Visit',d.get('vis')],['Day',d.get('date')||'Not chosen'],['Time',d.get('time')],['Name',d.get('name')||'-'],['Patient',d.get('pat')||'-']]}
+function draw(){var r=rows();sum.innerHTML=r.map(function(x){return'<dt>'+x[0]+'</dt><dd></dd>'}).join('');var dd=sum.querySelectorAll('dd');r.forEach(function(x,i){dd[i].textContent=x[1]})}
+f.addEventListener('input',draw);draw();
+f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);var t='Hi Abhay, I tried the booking form on the '+B.dataset.name+' demo website.\n'+rows().map(function(x){return x[0]+': '+x[1]}).join('\n')+(d.get('note')?'\nNote: '+d.get('note'):'');window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')});
+/* today in hours */
+var hl=document.querySelectorAll('#hours li');if(hl.length===7){hl[(new Date().getDay()+6)%7].classList.add('today')}
+})();
+</script>
+<script defer src="/assets/sample-cta.js"></script>
+</body>
+</html>
